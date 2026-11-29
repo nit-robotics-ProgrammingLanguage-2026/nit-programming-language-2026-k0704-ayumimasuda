@@ -1,9 +1,9 @@
 #include <stdio.h>
 
-/* 偶数の合計を保持する関数 */
+/* 偶数の累積和を保持する関数 */
 int calculateCumulativeSum(int evenNumber)
 {
-    /* 関数終了後も値を保持し、次の呼び出しに引き継ぐ */
+    /* static変数は関数終了後も値を保持し、次回呼び出し時に引き継がれる */
     static int cumulativeSum = 0;
 
     cumulativeSum += evenNumber;
